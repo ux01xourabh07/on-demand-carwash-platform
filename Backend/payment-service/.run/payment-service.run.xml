@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="payment-service" type="CompoundRunConfigurationType">
+    <toRun name="PaymentServiceApplication" type="Application" />
+    <toRun name="PaymentServiceApplication Port 8097" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>

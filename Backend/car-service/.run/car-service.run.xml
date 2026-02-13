@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="car-service" type="CompoundRunConfigurationType">
+    <toRun name="CarServiceApplication" type="Application" />
+    <toRun name="CarServiceApplication Port 8095" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>

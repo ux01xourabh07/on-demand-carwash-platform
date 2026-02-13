@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Authenticate-Service" type="CompoundRunConfigurationType">
+    <toRun name="AuthenticateServiceApplication" type="Application" />
+    <toRun name="AuthenticateServiceApplication Port 8092" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>

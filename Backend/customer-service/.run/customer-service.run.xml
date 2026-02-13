@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="customer-service" type="CompoundRunConfigurationType">
+    <toRun name="CustomerServiceApplication" type="Application" />
+    <toRun name="CustomerServiceApplication Port 8093" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>

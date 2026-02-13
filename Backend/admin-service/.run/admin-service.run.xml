@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="admin-service" type="CompoundRunConfigurationType">
+    <toRun name="AdminServiceApplication" type="Application" />
+    <toRun name="AdminServiceApplication Port 8098" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>

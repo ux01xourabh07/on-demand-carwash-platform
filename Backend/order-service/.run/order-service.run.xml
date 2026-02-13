@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="order-service" type="CompoundRunConfigurationType">
+    <toRun name="OrderServiceApplication" type="Application" />
+    <toRun name="OrderServiceApplication Port 8096" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>

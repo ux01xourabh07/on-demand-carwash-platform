@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="washer-service" type="CompoundRunConfigurationType">
+    <toRun name="WasherServiceApplication" type="Application" />
+    <toRun name="WasherServiceApplication Port 8094" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>
